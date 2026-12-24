@@ -1,0 +1,10 @@
+<odoo>
+    <record id="test_estate_house_view" model = "ir.actions.act_window">
+        
+        <field name = "name"> Houses View </field>
+        <field name = "res_model">estate.houses</field>
+        <field name = "view_mode">list,form</field>
+    </record>
+</odoo>
+
+<!-- estate.houses -->

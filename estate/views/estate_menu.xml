@@ -1,0 +1,21 @@
+<odoo>
+    <menuitem id= "test_menu_root" name="Real Estate">
+        <menuitem id= "test_first_level_menu" name="Estate">
+            <menuitem id= "test_model_menu_action" action="test_estate_view">
+            <!-- <menuitem id= "test_model_menu_action" action="test_estate_view"> -->
+            </menuitem>
+        </menuitem>
+        <menuitem id= "test_first_level_menu_2" name="Estate 4">
+            <menuitem id= "test_model_menu_action_2" action="test_estate_view">
+            </menuitem>
+        </menuitem>
+        
+        <menuitem id = "flat_form_root_2" name ="Flat estate 2" action="test_estate_house_view" />
+        <!-- <menuitem id = "inner_flat_form" name = "baby flatform" /> -->
+    </menuitem>
+    <menuitem id = "flat_form_root" name ="Flat estate 1" action="test_estate_house_view"/>
+    <menuitem id = "inner_flat_form_baby" name = "baby flatform"  action="test_estate_house_view"  parent="flat_form_root"/>
+    <menuitem id = "inner_inner_flat_form_baby" name = "baby baby flatform"  action="test_estate_house_view"  parent="inner_flat_form_baby"/>
+    <menuitem id = "inner_flat_form_baby_2" name = "baby flatform 2"  action="test_estate_house_view"  parent="flat_form_root"/>
+
+</odoo>
