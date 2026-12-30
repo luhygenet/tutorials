@@ -11,6 +11,16 @@ class EstateModel(models.Model):
 
     name = fields.Char(required=True, default="Unknown")
     description = fields.Text(help="provide a description please")
+    property_type_id = fields.Many2one("estate.property.type", string="Property Type")
+    sales_person_id = fields.Many2one(
+        "res.users",
+        string="Salesperson",
+        index=True,
+        tracking=True,
+        default=lambda self: self.env.user,
+    )
+
+    buyer_id = fields.Many2one("res.users", string="Buyer", copy="False")
     # active = fields.Boolean(default=False)
     postcode = fields.Char()
     date_availability = fields.Date(default=_default_date_availability, copy=False)
@@ -42,3 +52,4 @@ class EstateModel(models.Model):
         copy=False,
         # required=True,
     )
+    tag_ids = fields.Many2many("estate.tags")
